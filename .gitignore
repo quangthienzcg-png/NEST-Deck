@@ -1,0 +1,11 @@
+# Bản đang dùng hằng ngày, có dữ liệu riêng: không bao giờ đưa lên GitHub.
+/App/
+/target
+/gen
+/data
+/dist
+/Kem theo
+*.exe
+*.log
+.DS_Store
+Thumbs.db
